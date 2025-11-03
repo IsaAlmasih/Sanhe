@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Общая база.</title>
+    {% load static %}
+    <link href="{% static 'css/email_list.css' %}" rel="stylesheet">
+</head>
+ <body>
+        <h2>Список Email'ов</h2>
+    <ul>
+        {% for email in emails %}
+            <li>{{ email.name }}</li>
+        {% empty %}
+            <li>Пока нет email'ов</li>
+        {% endfor %}
+    </ul>
+    <div class="wrapper">
+        <td>
+            <form method="get" action="{% url 'tenMan_list' %}">
+        <input type="text" name="word" placeholder="Сообщение десятнику">
+        <button type="submit">Отправить сообщение</button>
+            </form>
+            <form method="get" action="{% url 'fiftyMan_list' %}">
+        <input type="text" name="word1" placeholder="Сообщение Сотнику">
+        <button type="submit">Отправить сообщение</button>
+            </form>
+            <form method="get" action="{% url 'thousandMan_list' %}">
+        <input type="text" name="word" placeholder="Сообщение Тысячнику">
+        <button type="submit">Отправить сообщение</button>
+            </form>
+        </td>
+    </div>
+    <div>
+    <p><a href="{% url 'email_list' %}">← К списку вопросов</a></p>
+    <p><a href="{% url 'fiftyMan_list' %}"> Пятидесятники</a></p>
+    <p><a href="{% url 'tenMan_list' %}">← Десятники</a></p>
+    <p><a href="{% url 'thousandMan_list' %}">Тысячники</a></p>
+    </div>
+        <div p2>
+    <h2>Сообщение от пятидесятника.</h2>
+        <p>{{ word }}</p>
+    </div>
+</body>
+
+

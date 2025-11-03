@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Досье</title>
+    {% load static %}
+</head>
+<body>
+    <h1>Досье на: {{ tenMan.surname }} {{ tenMan.name }} {{ tenMan.patronymic }}</h1>
+    <div class="dossier-text">
+        {{ tenMan.dossier }}
+    </div>
+    <a href="{% url 'dosser' %}" class="back-link">&larr; Вернуться к списку</a>
+</body>
+</html>

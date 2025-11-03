@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Общая база.</title>
+    {% load static %}
+    <link href="{% static 'css/tenMan.css' %}" rel="stylesheet">
+</head>
+ <body>
+        <h2>Список вопросов</h2>
+    <ul>
+        {% for email in tems %}
+            <li>{{ email.name }}</li>
+        {% empty %}
+            <li>Пока нет email'ов</li>
+        {% endfor %}
+    </ul>
+    <ul>
+        {% for i in questions %}
+            <li>{{ i.questions }}</li>
+        {% empty %}
+            <li>Пока нет email'ов</li>
+        {% endfor %}
+    </ul>
+    <div class="wrapper">
+    </div>
+    <div>
+    <p><a href="{% url 'email_list' %}">← Перейти на главную</a></p>
+    <p><a href="{% url 'tenMan_list' %}">← Десятники</a></p>
+    <p><a href="{% url 'fiftyMan_list' %}"> Пятидесятники</a></p>
+    <p><a href="{% url 'thousandMan_list' %}">Тысячники</a></p>
+    <p><a href="{% url 'tenThousander_list' %}">Десятитысячник</a></p>
+    <p><a href="{% url 'hundredThousander_list' %}">Стотысячники</a></p>
+    <p><a href="{% url 'millionBeforeJudge_list' %}">Миллионники</a></p>
+    </div>
+        <div p2>
+    <h2>Сообщение от пятидесятника.</h2>
+        <p>{{ word }}</p>
+    </div>
+</body>
+
+

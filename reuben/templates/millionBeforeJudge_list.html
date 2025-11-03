@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MillionBeforeJudge</title>
+    {% load static %}
+    <link href="{% static 'css/millionBeforeJudge.css' %}" rel="stylesheet">
+</head>
+ <body>
+    <h1 >Миллионник.</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Имя</th>
+                <th>Фамилия</th>
+                <th>Отчество</th>
+                <th>Досье</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for millionBeforeJudge in millionBeforeJudge %}
+                <tr>
+                    <td>{{ millionBeforeJudge.name }}</td>
+                    <td>{{ millionBeforeJudge.surname }}</td>
+                    <td>{{ millionBeforeJudge.patronymic }}</td>
+                    <td>{{ millionBeforeJudge.reason }}</td>
+
+                </tr>
+            {% empty %}
+                <td>Список</td>
+            {% endfor %}
+        </tbody>
+    </table>
+    <div p2>
+    <h2>Сообщение от судьи.</h2>
+        <p>{{ word }}</p>
+    </div>
+    <div p2>
+    <p><a href="{% url 'email_list' %}">← Перейти на главную</a></p>
+    <p><a href="{% url 'tenMan_list' %}">← Десятники</a></p>
+    <p><a href="{% url 'fiftyMan_list' %}"> Пятидесятники</a></p>
+    <p><a href="{% url 'thousandMan_list' %}">Тысячники</a></p>
+    <p><a href="{% url 'tenThousander_list' %}">Десятитысячник</a></p>
+    <p><a href="{% url 'hundredThousander_list' %}">Стотысячники</a></p>
+    <p><a href="{% url 'millionBeforeJudge_list' %}">Миллионники</a></p>
+    </div>
+        <div class="wrapper">
+        <td>
+            <form method="get" action="{% url 'email_list' %}">
+        <input type="text" name="word" placeholder="Ответ судье">
+        <button type="submit">Отправить сообщение</button>
+            </form>
+        </td>
+    </div>
+</body>

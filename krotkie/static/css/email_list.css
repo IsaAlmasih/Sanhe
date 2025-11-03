@@ -1,0 +1,61 @@
+body {
+  background: rgb(255, 255, 255);
+  font-size: 25px;
+  color: #000000;
+}
+
+
+body table {
+  align-items: center;
+  text-align: center;
+}
+
+
+body table thead tr th{
+    background: #ffffff;
+
+}
+
+
+h1 {
+  text-align: center;
+  color: #000000;
+  
+}
+
+
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+
+th, td {
+  padding: 12px 55px;
+  border: 1px solid #524747;
+}
+
+
+div p {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.puli {
+  background-color: #ffffff;
+  justify-content: center;
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+}
+
+.wrapper {
+  display: flex;
+  gap: 20px;
+  color: #be0909;
+}

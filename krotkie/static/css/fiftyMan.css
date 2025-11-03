@@ -1,0 +1,59 @@
+body {
+  background: rgb(255, 255, 255) !important;
+  gap: 19px;
+}
+
+
+body table {
+  align-items: center;
+  text-align: center;
+}
+
+
+body table thead tr th{
+    background: #ffffff;
+
+}
+
+
+h1 {
+  text-align: center;
+  color: #000000;
+  font-size: 30px;
+  
+}
+
+
+h2 {
+  text-align: center;
+  color: #000000;
+  font-size: 30px;
+  
+}
+
+
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+
+th, td {
+  padding: 12px 55px;
+  border: 1px solid #524747;
+}
+
+
+th {
+  background-color: #fe0000;
+  color: rgb(13, 13, 13);
+}
+
+
+div p {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
